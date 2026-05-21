@@ -4,7 +4,7 @@ Esse repositório é a **entrega da disciplina de DevOps Tools & Cloud Computing
 
 A API em si foi desenvolvida na disciplina de **Advanced Business Development with .NET**. Aqui o foco é outro: provar que conseguimos tirar a aplicação do "rodando no meu PC" e colocar ela em uma máquina virtual Azure, isolada em containers, com persistência de dados, sem nada amarrado no localhost.
 
-> 📺 **Vídeo da entrega no YouTube:** [SUBSTITUIR_PELO_LINK_DO_VIDEO]
+> 📺 **Vídeo da entrega no YouTube:** Ta no PDF
 > 🌐 **API rodando em nuvem (durante a banca):** `http://4.168.192.201:8080/swagger`
 
 ---
